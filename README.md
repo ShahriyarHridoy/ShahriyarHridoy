@@ -24,4 +24,4 @@
 
 [LinkedIn](https://www.linkedin.com/in/sm-shahriyar) · [Portfolio](https://sm-shahriyar.site) · smshahriyar.iit.du@gmail.com
 
-Most of my professional code is private to the companies I worked for, so some repos here show demo videos instead of source code.
+Most of my professional code is private, so some repos here show demo videos instead of source code.
